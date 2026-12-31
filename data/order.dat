@@ -1,0 +1,6 @@
+method accuracy paired small large
+SIEE 88.8 79.5 2.1062 1.8476
+Transformer 6.6 0.2 2.9277 2.5085
+Disabled 6.1 0.2 2.8511 2.7439
+Shuffled 5.2 0.0 2.8475 2.7340
+PPM-C 3.1 0.0 2.0248 2.0241

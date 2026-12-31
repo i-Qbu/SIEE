@@ -1,0 +1,7 @@
+corpus method coldK reuseK
+enwik8 SIEE 708.49937 677.98660
+enwik8 PPM-C 761.75868 737.05413
+enwik8 Transformer 1001.73363 899.93816
+WikiText SIEE 354.80806 337.35735
+WikiText PPM-C 375.80490 363.19734
+WikiText Transformer 489.08978 444.09220
